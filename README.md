@@ -1,3 +1,3 @@
 <a href="https://davidlh.com" alt="davidlh.com" align="center">
-  <img src="https://github.com/user-attachments/assets/4a57ef97-49cb-4bb2-b39f-cec75aba7dcf" width="100%" />
+  <img src="https://github.com/user-attachments/assets/76f5bb9f-92f8-428d-a681-109b9864cfac" width="100%" />
 </a>
